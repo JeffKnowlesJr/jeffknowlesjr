@@ -6,16 +6,15 @@ Full-stack web developer, based in Arlington, VA. I build web apps, cloud infras
 
 ## What I do
 
-- **Web Development** — TypeScript frontends (React, Next.js), backend services, plus WordPress and Webflow when they fit.
-- **Cloud & Infrastructure** — AWS, Firebase, Cloudflare — hosting, DNS, CDN, and deployment for performance and security.
-- **Google Analytics 4 & SEO** — GA4, data pipelines, search optimization — understand your traffic and grow your visibility.
+- **Web Development**
+- **Cloud & Infrastructure** 
+- **Google Analytics 4 & SEO**
 
 ## Open source & products
 
 | Project | Repo | Live |
 |---------|------|------|
-| **jkjrdev.com** — portfolio & blog (Next.js 15, TypeScript, Tailwind CSS, Cloudflare Pages) | [JeffKnowlesJr/jkjrdev](https://github.com/JeffKnowlesJr/jkjrdev) | [jkjrdev.com](https://www.jkjrdev.com) |
-| **PII.link** — time tracking & project management (Next.js, Firebase, TypeScript) | [JeffKnowlesJr/pii-link](https://github.com/JeffKnowlesJr/pii-link) | [pii.link](https://pii.link) |
+Coming Soon..
 
 ## Notes
 
@@ -23,13 +22,9 @@ Full-stack web developer, based in Arlington, VA. I build web apps, cloud infras
 |------|-------------|
 | [jeffs.link](https://jeffs.link) | Published Obsidian vault — development, tools, and workflows. |
 
-## Stack
-
-JavaScript, TypeScript, React, Next.js, Node.js, WordPress, Webflow, AWS, Firebase, Cloudflare, Google Analytics 4, Tailwind CSS
-
 ## Background
 
-AAS in Communication Design from Northern Virginia Community College. Immersive coding boot camp at Coding Dojo. Building for the web since 1999 — self-driven, always learning.
+AAS in Communication Design from Northern Virginia Community College. Immersive coding boot camp at Coding Dojo. Building for the web since 1999, and still learning.
 
 ## Get in touch
 
